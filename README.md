@@ -2,7 +2,7 @@
 
 The Parking Lot Management System is a robust Java application designed with a strong focus on Object-Oriented Programming (OOP) principles and design patterns. This project serves as a perfect demonstration for senior-level software engineering interviews.
 
-## 🚀 How to Run the Project
+##  How to Run the Project
 
 ### Prerequisites
 - **Java 17** or higher installed.
@@ -27,7 +27,7 @@ The Parking Lot Management System is a robust Java application designed with a s
 
 ---
 
-## 🏗️ Key OOP Concepts Used
+##  Key OOP Concepts Used
 
 This project was built to showcase deep understanding of software design. Here is how the core concepts are applied:
 
@@ -56,7 +56,7 @@ This project was built to showcase deep understanding of software design. Here i
 
 ---
 
-## 🎨 Design Patterns Included
+##  Design Patterns Included
 
 | Pattern | Implementation | Purpose |
 | :--- | :--- | :--- |
@@ -67,7 +67,7 @@ This project was built to showcase deep understanding of software design. Here i
 
 ---
 
-## 💡 Suggestions for Improvements
+##  Suggestions for Improvements
 
 1. **Persistence Layer**: Integrate a database (like H2 or PostgreSQL).
 2. **REST API**: Use Spring Boot to expose RESTful endpoints.
